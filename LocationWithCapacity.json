@@ -1,0 +1,569 @@
+[
+    {
+      "Floor": "Ground floor",
+      "Zone": "NA",
+      "Room Name": "Convention Centre - 1",
+      "Seating Capacity": "100",
+      "Direction": "From Lift, exit into the lobby, head straight into the main hallway, then turn left to reach Convention Center 1."
+    },
+    {
+      "Floor": "Ground floor",
+      "Zone": "NA",
+      "Room Name": "Convention Centre - 2",
+      "Seating Capacity": "60",
+      "Direction": "From Lift, exit into the lobby, head straight into the main hallway, pass Convention Center 1, and find Convention Center 2 on the Right."
+    },
+    {
+      "Floor": "Ground floor",
+      "Zone": "NA",
+      "Room Name": "Cafeteria",
+      "Seating Capacity": "NA",
+      "Direction": "From Lift, exit into the lobby, head straight into the main hallway, on your right side you will find cafeteria."
+    },
+    {
+      "Floor": "First",
+      "Zone": "North",
+      "Room Name": "Experience Centre",
+      "Seating Capacity": "NA",
+      "Direction": "From Lift, exit into the lobby, head straight to the central bay, take right and walk past the IT helpdesk. Experience Centre will be on your right."
+    },
+    {
+      "Floor": "First",
+      "Zone": "North",
+      "Room Name": "IT Help Desk",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, head straight to the central bay, then turn right; 'IT Help Desk' is just ahead on the left."
+    },
+    {
+      "Floor": "First",
+      "Zone": "Center",
+      "Room Name": "Gavatar",
+      "Seating Capacity": null,
+      "Direction": "From Lift, exit into the lobby and walk straight to the central bay; 'Gavatar' is the large open area in the center."
+    },
+    {
+      "Floor": "First",
+      "Zone": "South",
+      "Room Name": "Bharat Room",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, walk straight past reception to the cowork area; 'Bharat' is on the far left."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "North",
+      "Room Name": "Flute",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, turn right toward the north wing corridor; 'Flute' is a short walk ahead before the north-side emergency exit."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "North",
+      "Room Name": "Lab",
+      "Seating Capacity": "NA",
+      "Direction": "From Lift, exit into the lobby, turn right toward the north wing and walk to the far end; 'Lab' is the large lab on your left."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "North",
+      "Room Name": "Guitar",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, head straight to the central bay, then turn right; walk to the far end; then turn left; 'Guitar' is the meeting room at end of the corridor."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "Center",
+      "Room Name": "Sitar",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, head straight to the central bay; 'Sitar' is the meeting room ahead near the pantry."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "South",
+      "Room Name": "Violin",
+      "Seating Capacity": "3",
+      "Direction": "From Lift, exit into the lobby, turn left to the south wing corridor; 'Violin' is near the washrooms along this corridor."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "South",
+      "Room Name": "Cabin-SI B",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, exit into the lobby, turn left to the south wing corridor and walk to the far end; 'Cabin-SI B' is in the cabin row."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "South",
+      "Room Name": "Cabin-SI EP IAA FIN",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, exit into the lobby, turn left to the south wing corridor and continue to the far end; 'Cabin-SI EP IAA FIN' is in the cabin row."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "South",
+      "Room Name": "Cabin-SI EP IAA ",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, exit into the lobby, turn left to the south wing corridor and continue to the far end; 'Cabin-SI EP IAA' is in the cabin row."
+    },
+    {
+      "Floor": "Second",
+      "Zone": "South",
+      "Room Name": "Palash",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left to the south wing corridor and continue to the far end; then turn right and walk to the far end; 'Palash' is the meeting room at the south-west corner."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "North",
+      "Room Name": "Cabin-SFS PS EA CLE",
+      "Seating Capacity": "Functional area",
+      "Direction": "From Lift, exit into the lobby, turn right into the north wing corridor; 'Functional area - SFS PSEA CLE' is on your left before the North Emergency Exit."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "North",
+      "Room Name": "Cedar",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn right into the north wing corridor and walk to the far end; 'Cedar' is on your right near the North Emergency Exit."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "North",
+      "Room Name": "Banyan",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn right into the north wing corridor and walk to the far end; 'Banyan' is on your left after 'Birch'."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "North",
+      "Room Name": "Birch",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn right into the north wing corridor and walk to the far end; 'Birch' is on your left between 'Banyan' and 'Cedar'."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "North",
+      "Room Name": "Maple",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, from the central bay, turn right toward the north wing; Walk to the far end; From there take a left, 'Maple' is present at the end of the corridor."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "North",
+      "Room Name": "Hazel",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, from the central bay, turn right toward the north wing; Walk to the far end; From there take a left, 'Hazel' is present at the end of the corridor, beside Maple."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "Center",
+      "Room Name": "Pine",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, walk straight to the center bay; 'Pine' is directly ahead."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "South",
+      "Room Name": "Cabin-SFSPL",
+      "Seating Capacity": "Cabin ",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; 'Cabin-SFSPL' is in the cabin row near the South Emergency Exit."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "South",
+      "Room Name": "Cabin-DI SW",
+      "Seating Capacity": "Cabin ",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; Walk to the far end; 'Cabin-DI SW' is present at the end of the corridor."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "South",
+      "Room Name": "Teak",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; Walk to the far end; 'Teak' is present at the end of the corridor beside Cabin-DI SW."
+    },
+    {
+      "Floor": "Third",
+      "Zone": "South",
+      "Room Name": "Oak",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; Walk to the far end; 'Teak' is present at the end of the corridor beside Teak"
+    },
+    {
+      "Floor": "Third",
+      "Zone": "South",
+      "Room Name": "Alder",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; Walk to the far end; Take a Right; 'Alder' is present at the end of the corridor."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "North",
+      "Room Name": "Jasmine",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, follow signage to 'Jasmine'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "North",
+      "Room Name": "Tulip",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Tulip'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "North",
+      "Room Name": "Lily",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Lily'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "North",
+      "Room Name": "Orchid",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Orchid'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "North",
+      "Room Name": "Lotus",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Lotus'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "Center",
+      "Room Name": "IRIS",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, walk straight to the center bay; 'Iris' is directly ahead."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "South",
+      "Room Name": "Lavender",
+      "Seating Capacity": "3",
+      "Direction": "From Lift, follow signage to 'Lavender'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "South",
+      "Room Name": "Sunflower",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Sunflower'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "South",
+      "Room Name": "Marigold",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Marigold'."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "South",
+      "Room Name": "Rose",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, head left into the north wing corridor; 'Rose' is the first meeting room on your left."
+    },
+    {
+      "Floor": "Fourth",
+      "Zone": "South",
+      "Room Name": "Daisy",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left to the south wing corridor; 'Daisy' is midway down on your right."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "North",
+      "Room Name": "Copper",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, follow signage to 'Copper'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "North",
+      "Room Name": "Topaz",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Topaz'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "North",
+      "Room Name": "Bronze",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Bronze'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "North",
+      "Room Name": "Diamond",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Diamond'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "North",
+      "Room Name": "Platinum",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Platinum'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "Center",
+      "Room Name": "Gold",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, walk straight ahead; 'Gold' is directly in the center bay."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "South",
+      "Room Name": "MO",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, follow signage to 'MO'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "South",
+      "Room Name": "Cabin-SMO MGM",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, follow signage to 'Cabin-SMO MGM'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "South",
+      "Room Name": "Emerald",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Emerald'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "South",
+      "Room Name": "Solitaire",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, follow signage to 'Solitaire'."
+    },
+    {
+      "Floor": "Fifth",
+      "Zone": "South",
+      "Room Name": "Silver",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn right towards the south wing corridor; 'Silver' is at the far end past Emerald and Solitaire."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "North",
+      "Room Name": "Mars",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, walk straight into the center bay; 'Mars' is directly ahead."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "North",
+      "Room Name": "DIFA",
+      "Seating Capacity": "NA",
+      "Direction": "From Lift, follow signage to 'DIFA'."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "North",
+      "Room Name": "Jupiter",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, follow signage to 'Jupiter'."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "North",
+      "Room Name": "DICS",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, follow signage to 'DICS'."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "North",
+      "Room Name": "Mercury",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Mercury' is next to Neptune."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "Center",
+      "Room Name": "Venus",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, walk straight into the center bay; 'Venus' is next to Mars."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "South",
+      "Room Name": "Star",
+      "Seating Capacity": "3",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; 'Star' is the first meeting room on your right."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "South",
+      "Room Name": "Cabin-DIPA",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, follow signage to 'Cabin-DIPA'."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "South",
+      "Room Name": "Pluto",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Pluto' is next to Saturn."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "South",
+      "Room Name": "Saturn",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Saturn' is the first meeting room on your left."
+    },
+    {
+      "Floor": "Sixth",
+      "Zone": "South",
+      "Room Name": "Neptune",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Neptune' is next to Pluto."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "North",
+      "Room Name": "Success",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, head towards the north wing corridor; 'Success' is next to Classic."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "North",
+      "Room Name": "Winner",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; 'Winner' is next to Achiever."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "North",
+      "Room Name": "Classic",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, head towards the north wing corridor; 'Classic' is next to Creative."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "North",
+      "Room Name": "Cabin-DI MC",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, follow signage to 'Cabin-DI MC'."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "North",
+      "Room Name": "Creative",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, head towards the north wing corridor; 'Creative' is next to Blossom."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "Center",
+      "Room Name": "Inspire",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, head towards the north wing corridor; 'Inspire' is next to Success."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "South",
+      "Room Name": "Achiever",
+      "Seating Capacity": "3",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; 'Achiever' is the first meeting room on your right."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "South",
+      "Room Name": "Cabin-DI MGM",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, follow signage to 'Cabin-DI MGM'."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "South",
+      "Room Name": "Splendid",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; 'Splendid' is at the far end."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "South",
+      "Room Name": "Cabin-DI MGM",
+      "Seating Capacity": "Cabin",
+      "Direction": "From Lift, follow signage to 'Cabin-DI MGM'."
+    },
+    {
+      "Floor": "Seventh",
+      "Zone": "South",
+      "Room Name": "Blossom",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left to the north wing corridor; 'Blossom' is the first on the left."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "North",
+      "Room Name": "Peacock",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, walk straight into the center bay; 'Peacock' is directly ahead."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "North",
+      "Room Name": "Lab (SI - E)",
+      "Seating Capacity": "NA",
+      "Direction": "From Lift, follow signage to 'Lab (SI - E)'."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "North",
+      "Room Name": "Sparrow",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; 'Sparrow' is next to Owl."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "Center",
+      "Room Name": "Hornbill",
+      "Seating Capacity": "10",
+      "Direction": "From Lift, exit into the lobby, walk straight into the center bay; 'Hornbill' is next to Peacock."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "South",
+      "Room Name": "Owl",
+      "Seating Capacity": "3",
+      "Direction": "From Lift, exit into the lobby, turn left into the south wing corridor; 'Owl' is the first meeting room on your right."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "South",
+      "Room Name": "Flamingo",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Flamingo' is next to Phoenix."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "South",
+      "Room Name": "Phoenix",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Phoenix' is next to Seagull."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "South",
+      "Room Name": "Seagull",
+      "Seating Capacity": "6",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Seagull' is the first meeting room on your left."
+    },
+    {
+      "Floor": "Eighth",
+      "Zone": "South",
+      "Room Name": "Dove",
+      "Seating Capacity": "4",
+      "Direction": "From Lift, exit into the lobby, turn left into the north wing corridor; 'Dove' is next to Flamingo."
+    }
+  ]
